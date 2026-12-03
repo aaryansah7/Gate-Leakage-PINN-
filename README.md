@@ -2,7 +2,7 @@
 
 **Author:** Aaryan Sah  
 **Application ID:** 2306528  
-**Course:** Next Generation Computing — End Term Idea Paper  
+**Course:** Next Generation Computing Systems — End Term Idea Paper  
 **Institution:** ATLAS SkillTech University, Mumbai, India
 
 ## 1. Project overview
